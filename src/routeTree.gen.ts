@@ -9,8 +9,110 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as UsersRouteImport } from './routes/users'
+import { Route as SubAdminRouteImport } from './routes/sub-admin'
+import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as SessionsRouteImport } from './routes/sessions'
+import { Route as RewardsRouteImport } from './routes/rewards'
+import { Route as ReportsRouteImport } from './routes/reports'
+import { Route as QuestionsRouteImport } from './routes/questions'
+import { Route as PracticeTokensRouteImport } from './routes/practice-tokens'
+import { Route as PracticeResultsRouteImport } from './routes/practice-results'
+import { Route as PaymentsRouteImport } from './routes/payments'
+import { Route as KycRouteImport } from './routes/kyc'
+import { Route as ExamsRouteImport } from './routes/exams'
+import { Route as EmailsRouteImport } from './routes/emails'
+import { Route as CoursesRouteImport } from './routes/courses'
+import { Route as CmsRouteImport } from './routes/cms'
+import { Route as CertificatesRouteImport } from './routes/certificates'
+import { Route as AuditRouteImport } from './routes/audit'
 import { Route as IndexRouteImport } from './routes/index'
 
+const UsersRoute = UsersRouteImport.update({
+  id: '/users',
+  path: '/users',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SubAdminRoute = SubAdminRouteImport.update({
+  id: '/sub-admin',
+  path: '/sub-admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SessionsRoute = SessionsRouteImport.update({
+  id: '/sessions',
+  path: '/sessions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RewardsRoute = RewardsRouteImport.update({
+  id: '/rewards',
+  path: '/rewards',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReportsRoute = ReportsRouteImport.update({
+  id: '/reports',
+  path: '/reports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const QuestionsRoute = QuestionsRouteImport.update({
+  id: '/questions',
+  path: '/questions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PracticeTokensRoute = PracticeTokensRouteImport.update({
+  id: '/practice-tokens',
+  path: '/practice-tokens',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PracticeResultsRoute = PracticeResultsRouteImport.update({
+  id: '/practice-results',
+  path: '/practice-results',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PaymentsRoute = PaymentsRouteImport.update({
+  id: '/payments',
+  path: '/payments',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KycRoute = KycRouteImport.update({
+  id: '/kyc',
+  path: '/kyc',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExamsRoute = ExamsRouteImport.update({
+  id: '/exams',
+  path: '/exams',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EmailsRoute = EmailsRouteImport.update({
+  id: '/emails',
+  path: '/emails',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoursesRoute = CoursesRouteImport.update({
+  id: '/courses',
+  path: '/courses',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CmsRoute = CmsRouteImport.update({
+  id: '/cms',
+  path: '/cms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CertificatesRoute = CertificatesRouteImport.update({
+  id: '/certificates',
+  path: '/certificates',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuditRoute = AuditRouteImport.update({
+  id: '/audit',
+  path: '/audit',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
@@ -19,28 +121,270 @@ const IndexRoute = IndexRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/audit': typeof AuditRoute
+  '/certificates': typeof CertificatesRoute
+  '/cms': typeof CmsRoute
+  '/courses': typeof CoursesRoute
+  '/emails': typeof EmailsRoute
+  '/exams': typeof ExamsRoute
+  '/kyc': typeof KycRoute
+  '/payments': typeof PaymentsRoute
+  '/practice-results': typeof PracticeResultsRoute
+  '/practice-tokens': typeof PracticeTokensRoute
+  '/questions': typeof QuestionsRoute
+  '/reports': typeof ReportsRoute
+  '/rewards': typeof RewardsRoute
+  '/sessions': typeof SessionsRoute
+  '/settings': typeof SettingsRoute
+  '/sub-admin': typeof SubAdminRoute
+  '/users': typeof UsersRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/audit': typeof AuditRoute
+  '/certificates': typeof CertificatesRoute
+  '/cms': typeof CmsRoute
+  '/courses': typeof CoursesRoute
+  '/emails': typeof EmailsRoute
+  '/exams': typeof ExamsRoute
+  '/kyc': typeof KycRoute
+  '/payments': typeof PaymentsRoute
+  '/practice-results': typeof PracticeResultsRoute
+  '/practice-tokens': typeof PracticeTokensRoute
+  '/questions': typeof QuestionsRoute
+  '/reports': typeof ReportsRoute
+  '/rewards': typeof RewardsRoute
+  '/sessions': typeof SessionsRoute
+  '/settings': typeof SettingsRoute
+  '/sub-admin': typeof SubAdminRoute
+  '/users': typeof UsersRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/audit': typeof AuditRoute
+  '/certificates': typeof CertificatesRoute
+  '/cms': typeof CmsRoute
+  '/courses': typeof CoursesRoute
+  '/emails': typeof EmailsRoute
+  '/exams': typeof ExamsRoute
+  '/kyc': typeof KycRoute
+  '/payments': typeof PaymentsRoute
+  '/practice-results': typeof PracticeResultsRoute
+  '/practice-tokens': typeof PracticeTokensRoute
+  '/questions': typeof QuestionsRoute
+  '/reports': typeof ReportsRoute
+  '/rewards': typeof RewardsRoute
+  '/sessions': typeof SessionsRoute
+  '/settings': typeof SettingsRoute
+  '/sub-admin': typeof SubAdminRoute
+  '/users': typeof UsersRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/audit'
+    | '/certificates'
+    | '/cms'
+    | '/courses'
+    | '/emails'
+    | '/exams'
+    | '/kyc'
+    | '/payments'
+    | '/practice-results'
+    | '/practice-tokens'
+    | '/questions'
+    | '/reports'
+    | '/rewards'
+    | '/sessions'
+    | '/settings'
+    | '/sub-admin'
+    | '/users'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/audit'
+    | '/certificates'
+    | '/cms'
+    | '/courses'
+    | '/emails'
+    | '/exams'
+    | '/kyc'
+    | '/payments'
+    | '/practice-results'
+    | '/practice-tokens'
+    | '/questions'
+    | '/reports'
+    | '/rewards'
+    | '/sessions'
+    | '/settings'
+    | '/sub-admin'
+    | '/users'
+  id:
+    | '__root__'
+    | '/'
+    | '/audit'
+    | '/certificates'
+    | '/cms'
+    | '/courses'
+    | '/emails'
+    | '/exams'
+    | '/kyc'
+    | '/payments'
+    | '/practice-results'
+    | '/practice-tokens'
+    | '/questions'
+    | '/reports'
+    | '/rewards'
+    | '/sessions'
+    | '/settings'
+    | '/sub-admin'
+    | '/users'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AuditRoute: typeof AuditRoute
+  CertificatesRoute: typeof CertificatesRoute
+  CmsRoute: typeof CmsRoute
+  CoursesRoute: typeof CoursesRoute
+  EmailsRoute: typeof EmailsRoute
+  ExamsRoute: typeof ExamsRoute
+  KycRoute: typeof KycRoute
+  PaymentsRoute: typeof PaymentsRoute
+  PracticeResultsRoute: typeof PracticeResultsRoute
+  PracticeTokensRoute: typeof PracticeTokensRoute
+  QuestionsRoute: typeof QuestionsRoute
+  ReportsRoute: typeof ReportsRoute
+  RewardsRoute: typeof RewardsRoute
+  SessionsRoute: typeof SessionsRoute
+  SettingsRoute: typeof SettingsRoute
+  SubAdminRoute: typeof SubAdminRoute
+  UsersRoute: typeof UsersRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/users': {
+      id: '/users'
+      path: '/users'
+      fullPath: '/users'
+      preLoaderRoute: typeof UsersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sub-admin': {
+      id: '/sub-admin'
+      path: '/sub-admin'
+      fullPath: '/sub-admin'
+      preLoaderRoute: typeof SubAdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sessions': {
+      id: '/sessions'
+      path: '/sessions'
+      fullPath: '/sessions'
+      preLoaderRoute: typeof SessionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/rewards': {
+      id: '/rewards'
+      path: '/rewards'
+      fullPath: '/rewards'
+      preLoaderRoute: typeof RewardsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reports': {
+      id: '/reports'
+      path: '/reports'
+      fullPath: '/reports'
+      preLoaderRoute: typeof ReportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/questions': {
+      id: '/questions'
+      path: '/questions'
+      fullPath: '/questions'
+      preLoaderRoute: typeof QuestionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/practice-tokens': {
+      id: '/practice-tokens'
+      path: '/practice-tokens'
+      fullPath: '/practice-tokens'
+      preLoaderRoute: typeof PracticeTokensRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/practice-results': {
+      id: '/practice-results'
+      path: '/practice-results'
+      fullPath: '/practice-results'
+      preLoaderRoute: typeof PracticeResultsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/payments': {
+      id: '/payments'
+      path: '/payments'
+      fullPath: '/payments'
+      preLoaderRoute: typeof PaymentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kyc': {
+      id: '/kyc'
+      path: '/kyc'
+      fullPath: '/kyc'
+      preLoaderRoute: typeof KycRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/exams': {
+      id: '/exams'
+      path: '/exams'
+      fullPath: '/exams'
+      preLoaderRoute: typeof ExamsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/emails': {
+      id: '/emails'
+      path: '/emails'
+      fullPath: '/emails'
+      preLoaderRoute: typeof EmailsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses': {
+      id: '/courses'
+      path: '/courses'
+      fullPath: '/courses'
+      preLoaderRoute: typeof CoursesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cms': {
+      id: '/cms'
+      path: '/cms'
+      fullPath: '/cms'
+      preLoaderRoute: typeof CmsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/certificates': {
+      id: '/certificates'
+      path: '/certificates'
+      fullPath: '/certificates'
+      preLoaderRoute: typeof CertificatesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/audit': {
+      id: '/audit'
+      path: '/audit'
+      fullPath: '/audit'
+      preLoaderRoute: typeof AuditRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -53,6 +397,23 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AuditRoute: AuditRoute,
+  CertificatesRoute: CertificatesRoute,
+  CmsRoute: CmsRoute,
+  CoursesRoute: CoursesRoute,
+  EmailsRoute: EmailsRoute,
+  ExamsRoute: ExamsRoute,
+  KycRoute: KycRoute,
+  PaymentsRoute: PaymentsRoute,
+  PracticeResultsRoute: PracticeResultsRoute,
+  PracticeTokensRoute: PracticeTokensRoute,
+  QuestionsRoute: QuestionsRoute,
+  ReportsRoute: ReportsRoute,
+  RewardsRoute: RewardsRoute,
+  SessionsRoute: SessionsRoute,
+  SettingsRoute: SettingsRoute,
+  SubAdminRoute: SubAdminRoute,
+  UsersRoute: UsersRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
