@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { PlaceholderPage } from "@/components/admin/pages/PlaceholderPage";
+import { QuestionsPage } from "@/components/admin/pages/QuestionsPage";
 
 export const Route = createFileRoute("/questions")({
   head: () => ({
@@ -8,5 +8,5 @@ export const Route = createFileRoute("/questions")({
       { name: "description", content: "Manage exam questions and difficulty." },
     ],
   }),
-  component: () => <PlaceholderPage title="Question Bank" description="Manage exam questions and difficulty." />,
+  component: QuestionsPage,
 });
