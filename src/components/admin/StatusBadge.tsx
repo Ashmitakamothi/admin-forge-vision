@@ -15,21 +15,26 @@ export function StatusBadge({ tone = "neutral", children, className }: {
   tone?: Tone; children: React.ReactNode; className?: string;
 }) {
   return (
-    <span className={cn(
-      "inline-flex items-center gap-1.5 rounded-full px-2 py-0.5 text-xs font-medium",
-      styles[tone],
-      className,
-    )}>
-      <span className={cn(
-        "h-1.5 w-1.5 rounded-full",
-        tone === "success" && "bg-[oklch(0.55_0.18_155)]",
-        tone === "warning" && "bg-gold",
-        tone === "danger" && "bg-[oklch(0.6_0.22_25)]",
-        tone === "info" && "bg-[oklch(0.6_0.13_240)]",
-        tone === "neutral" && "bg-muted-foreground",
-        tone === "gold" && "bg-gold",
-      )} />
+    <span
+      className={cn(
+        "inline-flex w-fit min-w-fit max-w-max shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1 align-middle text-[12px] font-medium leading-none",
+        styles[tone],
+        className,
+      )}
+    >
+      <span
+        className={cn(
+          "h-1.5 w-1.5 shrink-0 rounded-full",
+          tone === "success" && "bg-[oklch(0.55_0.18_155)]",
+          tone === "warning" && "bg-gold",
+          tone === "danger" && "bg-[oklch(0.6_0.22_25)]",
+          tone === "info" && "bg-[oklch(0.6_0.13_240)]",
+          tone === "neutral" && "bg-muted-foreground",
+          tone === "gold" && "bg-gold",
+        )}
+      />
       {children}
     </span>
   );
 }
+
