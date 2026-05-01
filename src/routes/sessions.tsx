@@ -1,12 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { PlaceholderPage } from "@/components/admin/pages/PlaceholderPage";
+import { SessionsPage } from "@/components/admin/pages/SessionsPage";
 
 export const Route = createFileRoute("/sessions")({
   head: () => ({
     meta: [
-      { title: "Sessions — Amberon LMS Admin" },
-      { name: "description", content: "Manage video sessions and learning content." },
+      { title: "Course Sessions — Amberon LMS Admin" },
+      { name: "description", content: "Build your course curriculum with sections and lessons." },
     ],
   }),
-  component: () => <PlaceholderPage title="Sessions" description="Manage video sessions and learning content." />,
+  component: SessionsPage,
 });
