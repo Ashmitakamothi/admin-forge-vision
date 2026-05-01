@@ -37,19 +37,19 @@ export function DashboardPage() {
         breadcrumbs={[{ label: "Home" }, { label: "Dashboard" }]}
       />
 
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4 2xl:grid-cols-6">
-        <StatCard label="Total Users" value="24,892" delta={{ value: "12.4%", positive: true }} icon={Users} />
-        <StatCard label="Pending KYC" value="318" delta={{ value: "3.2%", positive: false }} icon={ShieldAlert} accent />
-        <StatCard label="Approved Users" value="22,104" delta={{ value: "8.1%", positive: true }} icon={UserCheck} />
-        <StatCard label="Total Courses" value="186" icon={BookOpen} />
-        <StatCard label="Total Sales" value="$1.84M" delta={{ value: "16.7%", positive: true }} icon={ShoppingBag} />
-        <StatCard label="Monthly Revenue" value="$47,600" delta={{ value: "6.3%", positive: true }} icon={TrendingUp} accent />
-        <StatCard label="Active Learners" value="9,412" icon={GraduationCap} />
-        <StatCard label="Course Completion" value="74.2%" delta={{ value: "1.8%", positive: true }} icon={CheckCircle2} />
-        <StatCard label="Exam Pass Ratio" value="68 / 32" icon={ClipboardList} />
-        <StatCard label="Practice Passed" value="3,184" icon={Target} />
-        <StatCard label="Reward Claims Pending" value="42" icon={Gift} accent />
-        <StatCard label="Avg. Session Time" value="34m 12s" delta={{ value: "4.2%", positive: true }} icon={TrendingUp} />
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <StatCard tone="blue"   label="Total Users"           value="24,892"  delta={{ value: "12.4%", positive: true }}  icon={Users} />
+        <StatCard tone="amber"  label="Pending KYC"           value="318"     delta={{ value: "3.2%",  positive: false }} icon={ShieldAlert} />
+        <StatCard tone="green"  label="Approved Users"        value="22,104"  delta={{ value: "8.1%",  positive: true }}  icon={UserCheck} />
+        <StatCard tone="violet" label="Total Courses"         value="186"                                                  icon={BookOpen} />
+        <StatCard tone="green"  label="Total Sales"           value="$1.84M"  delta={{ value: "16.7%", positive: true }}  icon={ShoppingBag} priority />
+        <StatCard tone="amber"  label="Monthly Revenue"       value="$47,600" delta={{ value: "6.3%",  positive: true }}  icon={TrendingUp} priority />
+        <StatCard tone="blue"   label="Active Learners"       value="9,412"                                                icon={GraduationCap} />
+        <StatCard tone="green"  label="Course Completion"     value="74.2%"   delta={{ value: "1.8%",  positive: true }}  icon={CheckCircle2} />
+        <StatCard tone="slate"  label="Exam Pass Ratio"       value="68 / 32"                                              icon={ClipboardList} />
+        <StatCard tone="green"  label="Practice Passed"       value="3,184"                                                icon={Target} />
+        <StatCard tone="red"    label="Reward Claims Pending" value="42"                                                   icon={Gift} />
+        <StatCard tone="blue"   label="Avg. Session Time"     value="34m 12s" delta={{ value: "4.2%",  positive: true }}  icon={TrendingUp} />
       </div>
 
       <div className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-3">
