@@ -9,8 +9,80 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as UsersRouteImport } from './routes/users'
+import { Route as SubAdminRouteImport } from './routes/sub-admin'
+import { Route as SessionsRouteImport } from './routes/sessions'
+import { Route as RewardsRouteImport } from './routes/rewards'
+import { Route as QuestionsRouteImport } from './routes/questions'
+import { Route as PracticeTokensRouteImport } from './routes/practice-tokens'
+import { Route as PracticeResultsRouteImport } from './routes/practice-results'
+import { Route as PaymentsRouteImport } from './routes/payments'
+import { Route as KycRouteImport } from './routes/kyc'
+import { Route as ExamsRouteImport } from './routes/exams'
+import { Route as CoursesRouteImport } from './routes/courses'
+import { Route as CertificatesRouteImport } from './routes/certificates'
 import { Route as IndexRouteImport } from './routes/index'
 
+const UsersRoute = UsersRouteImport.update({
+  id: '/users',
+  path: '/users',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SubAdminRoute = SubAdminRouteImport.update({
+  id: '/sub-admin',
+  path: '/sub-admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SessionsRoute = SessionsRouteImport.update({
+  id: '/sessions',
+  path: '/sessions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RewardsRoute = RewardsRouteImport.update({
+  id: '/rewards',
+  path: '/rewards',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const QuestionsRoute = QuestionsRouteImport.update({
+  id: '/questions',
+  path: '/questions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PracticeTokensRoute = PracticeTokensRouteImport.update({
+  id: '/practice-tokens',
+  path: '/practice-tokens',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PracticeResultsRoute = PracticeResultsRouteImport.update({
+  id: '/practice-results',
+  path: '/practice-results',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PaymentsRoute = PaymentsRouteImport.update({
+  id: '/payments',
+  path: '/payments',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KycRoute = KycRouteImport.update({
+  id: '/kyc',
+  path: '/kyc',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExamsRoute = ExamsRouteImport.update({
+  id: '/exams',
+  path: '/exams',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoursesRoute = CoursesRouteImport.update({
+  id: '/courses',
+  path: '/courses',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CertificatesRoute = CertificatesRouteImport.update({
+  id: '/certificates',
+  path: '/certificates',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
@@ -19,28 +91,200 @@ const IndexRoute = IndexRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/certificates': typeof CertificatesRoute
+  '/courses': typeof CoursesRoute
+  '/exams': typeof ExamsRoute
+  '/kyc': typeof KycRoute
+  '/payments': typeof PaymentsRoute
+  '/practice-results': typeof PracticeResultsRoute
+  '/practice-tokens': typeof PracticeTokensRoute
+  '/questions': typeof QuestionsRoute
+  '/rewards': typeof RewardsRoute
+  '/sessions': typeof SessionsRoute
+  '/sub-admin': typeof SubAdminRoute
+  '/users': typeof UsersRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/certificates': typeof CertificatesRoute
+  '/courses': typeof CoursesRoute
+  '/exams': typeof ExamsRoute
+  '/kyc': typeof KycRoute
+  '/payments': typeof PaymentsRoute
+  '/practice-results': typeof PracticeResultsRoute
+  '/practice-tokens': typeof PracticeTokensRoute
+  '/questions': typeof QuestionsRoute
+  '/rewards': typeof RewardsRoute
+  '/sessions': typeof SessionsRoute
+  '/sub-admin': typeof SubAdminRoute
+  '/users': typeof UsersRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/certificates': typeof CertificatesRoute
+  '/courses': typeof CoursesRoute
+  '/exams': typeof ExamsRoute
+  '/kyc': typeof KycRoute
+  '/payments': typeof PaymentsRoute
+  '/practice-results': typeof PracticeResultsRoute
+  '/practice-tokens': typeof PracticeTokensRoute
+  '/questions': typeof QuestionsRoute
+  '/rewards': typeof RewardsRoute
+  '/sessions': typeof SessionsRoute
+  '/sub-admin': typeof SubAdminRoute
+  '/users': typeof UsersRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/certificates'
+    | '/courses'
+    | '/exams'
+    | '/kyc'
+    | '/payments'
+    | '/practice-results'
+    | '/practice-tokens'
+    | '/questions'
+    | '/rewards'
+    | '/sessions'
+    | '/sub-admin'
+    | '/users'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/certificates'
+    | '/courses'
+    | '/exams'
+    | '/kyc'
+    | '/payments'
+    | '/practice-results'
+    | '/practice-tokens'
+    | '/questions'
+    | '/rewards'
+    | '/sessions'
+    | '/sub-admin'
+    | '/users'
+  id:
+    | '__root__'
+    | '/'
+    | '/certificates'
+    | '/courses'
+    | '/exams'
+    | '/kyc'
+    | '/payments'
+    | '/practice-results'
+    | '/practice-tokens'
+    | '/questions'
+    | '/rewards'
+    | '/sessions'
+    | '/sub-admin'
+    | '/users'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  CertificatesRoute: typeof CertificatesRoute
+  CoursesRoute: typeof CoursesRoute
+  ExamsRoute: typeof ExamsRoute
+  KycRoute: typeof KycRoute
+  PaymentsRoute: typeof PaymentsRoute
+  PracticeResultsRoute: typeof PracticeResultsRoute
+  PracticeTokensRoute: typeof PracticeTokensRoute
+  QuestionsRoute: typeof QuestionsRoute
+  RewardsRoute: typeof RewardsRoute
+  SessionsRoute: typeof SessionsRoute
+  SubAdminRoute: typeof SubAdminRoute
+  UsersRoute: typeof UsersRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/users': {
+      id: '/users'
+      path: '/users'
+      fullPath: '/users'
+      preLoaderRoute: typeof UsersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sub-admin': {
+      id: '/sub-admin'
+      path: '/sub-admin'
+      fullPath: '/sub-admin'
+      preLoaderRoute: typeof SubAdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sessions': {
+      id: '/sessions'
+      path: '/sessions'
+      fullPath: '/sessions'
+      preLoaderRoute: typeof SessionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/rewards': {
+      id: '/rewards'
+      path: '/rewards'
+      fullPath: '/rewards'
+      preLoaderRoute: typeof RewardsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/questions': {
+      id: '/questions'
+      path: '/questions'
+      fullPath: '/questions'
+      preLoaderRoute: typeof QuestionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/practice-tokens': {
+      id: '/practice-tokens'
+      path: '/practice-tokens'
+      fullPath: '/practice-tokens'
+      preLoaderRoute: typeof PracticeTokensRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/practice-results': {
+      id: '/practice-results'
+      path: '/practice-results'
+      fullPath: '/practice-results'
+      preLoaderRoute: typeof PracticeResultsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/payments': {
+      id: '/payments'
+      path: '/payments'
+      fullPath: '/payments'
+      preLoaderRoute: typeof PaymentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kyc': {
+      id: '/kyc'
+      path: '/kyc'
+      fullPath: '/kyc'
+      preLoaderRoute: typeof KycRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/exams': {
+      id: '/exams'
+      path: '/exams'
+      fullPath: '/exams'
+      preLoaderRoute: typeof ExamsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses': {
+      id: '/courses'
+      path: '/courses'
+      fullPath: '/courses'
+      preLoaderRoute: typeof CoursesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/certificates': {
+      id: '/certificates'
+      path: '/certificates'
+      fullPath: '/certificates'
+      preLoaderRoute: typeof CertificatesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -53,6 +297,18 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  CertificatesRoute: CertificatesRoute,
+  CoursesRoute: CoursesRoute,
+  ExamsRoute: ExamsRoute,
+  KycRoute: KycRoute,
+  PaymentsRoute: PaymentsRoute,
+  PracticeResultsRoute: PracticeResultsRoute,
+  PracticeTokensRoute: PracticeTokensRoute,
+  QuestionsRoute: QuestionsRoute,
+  RewardsRoute: RewardsRoute,
+  SessionsRoute: SessionsRoute,
+  SubAdminRoute: SubAdminRoute,
+  UsersRoute: UsersRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
