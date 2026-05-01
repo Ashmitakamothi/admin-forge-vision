@@ -107,10 +107,10 @@ export function StatCard({
         </div>
         {Icon && (
           <div
-            style={{ backgroundColor: t.iconBg }}
+            style={{ backgroundColor: t.iconBg, color: t.iconFg }}
             className="flex h-9 w-9 items-center justify-center rounded-[10px]"
           >
-            <Icon className="h-[18px] w-[18px]" style={{ color: t.iconFg }} />
+            <Icon className="h-[18px] w-[18px]" />
           </div>
         )}
       </div>
