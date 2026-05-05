@@ -1,6 +1,4 @@
-import { Outlet, Link, createRootRoute, HeadContent, Scripts } from "@tanstack/react-router";
-
-import appCss from "../styles.css?url";
+import { Outlet, Link, createRootRoute } from "@tanstack/react-router";
 
 function NotFoundComponent() {
   return (
@@ -25,48 +23,9 @@ function NotFoundComponent() {
 }
 
 export const Route = createRootRoute({
-  head: () => ({
-    meta: [
-      { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Amberon LMS — Admin" },
-      { name: "description", content: "Enterprise admin dashboard for the Amberon Learning Management Platform." },
-      { name: "author", content: "Amberon" },
-      { property: "og:title", content: "Amberon LMS — Admin" },
-      { property: "og:description", content: "Enterprise admin dashboard for the Amberon Learning Management Platform." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
-      { name: "twitter:title", content: "Amberon LMS — Admin" },
-      { name: "twitter:description", content: "Enterprise admin dashboard for the Amberon Learning Management Platform." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/4d804867-3562-4747-8955-b4e72022530d/id-preview-eca5d509--73dd0f7a-bb88-4dfa-a378-60a7039b3a74.lovable.app-1777801759724.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/4d804867-3562-4747-8955-b4e72022530d/id-preview-eca5d509--73dd0f7a-bb88-4dfa-a378-60a7039b3a74.lovable.app-1777801759724.png" },
-    ],
-    links: [
-      {
-        rel: "stylesheet",
-        href: appCss,
-      },
-    ],
-  }),
-  shellComponent: RootShell,
   component: RootComponent,
   notFoundComponent: NotFoundComponent,
 });
-
-function RootShell({ children }: { children: React.ReactNode }) {
-  return (
-    <html lang="en">
-      <head>
-        <HeadContent />
-      </head>
-      <body>
-        {children}
-        <Scripts />
-      </body>
-    </html>
-  );
-}
 
 function RootComponent() {
   return <Outlet />;
